@@ -249,7 +249,7 @@ export default function References() {
               </div>
 
               {/* Right Side - Visual Element */}
-              <div className="relative bg-gradient-to-br from-[#DDFF00]/10 to-purple-500/10 p-12 lg:p-16 flex items-center justify-center">
+              <div className="relative bg-linear-to-br from-[#DDFF00]/10 to-purple-500/10 p-12 lg:p-16 flex items-center justify-center">
                 <div className="relative">
                   {/* Floating Elements */}
                   <div className="absolute -top-8 -left-8 w-24 h-24 bg-[#DDFF00]/20 rounded-full blur-2xl animate-pulse" />

@@ -251,7 +251,7 @@ export default function Sidebar() {
 
           {/* Copyright */}
           <p className="text-xs text-gray-600 mt-4 text-center">
-            © 2026 Fardin Farabi
+            © 2027 Fardin Farabi
           </p>
         </div>
       </aside>

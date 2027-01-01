@@ -259,17 +259,13 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-8" />
+        <div className="h-px bg-linear-to-r from-transparent via-white/10 to-transparent mb-8" />
 
         {/* Footer Bottom */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           {/* Copyright */}
           <div className="flex items-center gap-2 text-gray-500 text-sm text-center md:text-left">
-            <span>© 2026 Fardin Farabi. All rights reserved.</span>
-            {/* <span className="hidden sm:inline">•</span> */}
-            {/* <span className="hidden sm:inline flex items-center gap-1">
-              Made with <Heart className="w-3 h-3 text-red-500 fill-red-500" /> in Bangladesh
-            </span> */}
+            <span>© 2027 Fardin Farabi. All rights reserved.</span>
           </div>
 
           {/* Legal Links & Scroll to Top */}
