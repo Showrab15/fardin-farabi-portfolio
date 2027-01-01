@@ -123,7 +123,8 @@ export default function Footer() {
             <div className="mb-6">
               <h2 className="text-3xl sm:text-4xl font-bold mb-3">
                 <span className="text-white">Fardin </span>
-                <span className="text-[#DDFF00]">Farabi</span>
+                <span className="text-[#DDFF00]">Farabi Chowdhury </span>
+                
               </h2>
               <p className="text-gray-400 text-sm  leading-relaxed max-w-sm">
                 Crafting beautiful digital experiences through thoughtful UI/UX
@@ -147,7 +148,7 @@ export default function Footer() {
                 <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-[#DDFF00]/10 transition-colors duration-300">
                   <Phone className="w-4 h-4" />
                 </div>
-                <span className="text-sm">+880 1878 131 404</span>
+                <span className="text-sm">07533971739</span>
               </p>
 
               <div className="flex items-center gap-3 text-gray-400 hover:text-[#DDFF00] transition-colors duration-300 group">
@@ -155,7 +156,7 @@ export default function Footer() {
                   <MapPin className="w-4 h-4" />
                 </div>
                 <span className="hover:text-[#DDFF00] transition-colors duration-300 group text-sm leading-relaxed">
-                  Chittagong, Bangladesh
+                  Albert Street, Riverside, CF116JQ
                 </span>
               </div>
             </div>

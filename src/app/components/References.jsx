@@ -220,7 +220,7 @@ export default function References() {
             <div className="grid md:grid-cols-2">
               {/* Left Side - Content */}
               <div className="p-12 lg:p-16 flex flex-col justify-center">
-                <h3 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
+                <h3 className="text-3xl font-bold mb-4 text-white">
                   {`Let's`} Create Together
                 </h3>
                 <p className="text-gray-400 mb-8 text-lg">
@@ -232,7 +232,7 @@ export default function References() {
                     target="_blank"
                     rel="noopener noreferrer"
                     href="https://wa.me/+8801878131404?text=Hi!%20I%E2%80%99m%20interested%20in%20working%20with%20you.%20Let%E2%80%99s%20chat!"
-                    className="group relative bg-[#DDFF00] text-black font-semibold px-8 py-4 rounded-full
+                    className="group relative bg-[#DDFF00] text-black font-semibold px-4 py-3 rounded-full
                transition-all duration-300 hover:scale-105 active:scale-95 overflow-hidden z-10"
                   >
                     <span className="relative z-10">Start a project</span>
@@ -241,7 +241,7 @@ export default function References() {
                   <button
                     id="work"
                     onClick={() => scrollToSection("work")}
-                    className="px-8 py-4 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 hover:border-[#DDFF00]/50 transition-all duration-300"
+                    className="cursor-pointer px-4 py-3 border-2 border-white/20 text-white font-semibold rounded-full hover:bg-white/5 hover:border-[#DDFF00]/50 transition-all duration-300"
                   >
                     View Work
                   </button>
